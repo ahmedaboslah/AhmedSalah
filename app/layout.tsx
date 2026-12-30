@@ -15,22 +15,22 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   title:
-    "Ahmed Salah Anter Mohamed | Mobile Application Developer | Flutter Developer (iOS & Android) | FrontEnd Developer",
+    "Ahmed Salah Anter Mohamed | Mobile Application Developer | Flutter Developer (iOS & Android)",
   description:
-    "Ahmed Salah Anter Mohamed, a Flutter mobile developer specializing in clean architecture, state management, and performance optimization.",
+    "Ahmed Salah Anter Mohamed, a Flutter Developer with 2+ years of experience building scalable cross-platform mobile applications for Android and iOS.",
   openGraph: {
     title:
-      "Ahmed Salah Anter Mohamed | Mobile Application Developer | Flutter Developer (iOS & Android) | FrontEnd Developer",
+      "Ahmed Salah Anter Mohamed | Mobile Application Developer | Flutter Developer (iOS & Android)",
     description:
-      "Flutter mobile developer specializing in clean architecture, state management, and performance optimization for production-ready apps.",
+      "Flutter Developer specializing in Clean Architecture, Bloc/Cubit state management, RESTful APIs, Firebase, payment gateways, and performance optimization.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "Ahmed Salah Anter Mohamed | Mobile Application Developer | Flutter Developer (iOS & Android) | FrontEnd Developer",
+      "Ahmed Salah Anter Mohamed | Mobile Application Developer | Flutter Developer (iOS & Android)",
     description:
-      "Flutter mobile developer specializing in clean architecture, state management, and performance optimization for production-ready apps.",
+      "Flutter Developer specializing in Clean Architecture, Bloc/Cubit state management, RESTful APIs, Firebase, payment gateways, and performance optimization.",
   },
 };
 

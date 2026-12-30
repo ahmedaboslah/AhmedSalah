@@ -5,9 +5,20 @@ import { ProjectsSection } from "./components/projects-section";
 import type { Project } from "./components/projects-section";
 
 const summary =
-  "Flutter Developer with 2+ years of experience building and delivering scalable mobile applications for Android & iOS, Skilled in Clean Architecture, Bloc/Cubit state management, and performance optimization, experienced in working with real clients, handling production apps, and publishing to App Store & Google Play, Passionate about building high-quality, user-friendly applications and continuously improving performance and maintainability";
+  "Flutter Developer with 2+ years of experience building, maintaining, and delivering scalable cross-platform mobile applications for Android and iOS. Experienced in Clean Architecture, Bloc/Cubit state management, RESTful API integration, Firebase, payment gateways, and performance optimization. Proven experience working on production applications for real clients, collaborating within development teams, and handling app deployment and publishing on Google Play and the App Store. Strong focus on writing clean, maintainable, and scalable code while delivering high-quality, user-friendly mobile experiences.";
 
 const experiences = [
+  {
+    role: "Flutter Developer",
+    company: "AlMaster",
+    type: "Full Time",
+    period: "May 2026 - Present",
+    bullets: [
+      "Integrated REST APIs, Firebase services, and state management solutions.",
+      "Improved app performance, architecture, and user experience.",
+      "Built production-grade Flutter applications with clean architecture and scalable code structure.",
+    ],
+  },
   {
     role: "Flutter Developer",
     company: "Harmony Invention Team",
@@ -74,7 +85,7 @@ const skills = {
     },
     {
       title: "State Management",
-      items: "Bloc, Cubit",
+      items: "Bloc, Cubit, Provider, ChangeNotifier",
     },
     {
       title: "Architecture",
@@ -85,6 +96,10 @@ const skills = {
       items: "REST APIs, Dio, HTTP, Firebase, Firestore",
     },
     {
+      title: "Third-Party Integrations",
+      items: "Firebase Services, Payment Gateways, Maps & Location Services",
+    },
+    {
       title: "Local Storage",
       items: "Hive",
     },
@@ -93,8 +108,12 @@ const skills = {
       items: "Git, CI/CD, Figma, Postman",
     },
     {
-      title: "Platforms",
-      items: "Android, iOS",
+      title: "Testing & Code Quality",
+      items: "Unit Testing, Golden Testing, Code Review, Debugging",
+    },
+    {
+      title: "Deployment & Platforms",
+      items: "Android, iOS, Google Play Console, App Store Connect",
     },
     {
       title: "Other",
@@ -112,13 +131,104 @@ const skills = {
 
 const projects: Project[] = [
   {
+    name: "Tefly App",
+    date: "Dec 2026",
+    status: "Published",
+    description:
+      "Arabic (RTL) bedtime storytelling app for children that lets kids listen to and read stories in a loved one's voice using voice cloning, with real-time word highlighting, offline reading, child and parent modes, QR device pairing, and in-app subscriptions.",
+    tags: ["Kids", "Education", "Published", "iOS", "Android"],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.tefly.app",
+      },
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/eg/app/%D8%B7%D9%81%D9%84%D9%8A/id6835479591?l=ar",
+      },
+    ],
+  },
+  {
+    name: "Meqyas App",
+    date: "Dec 2026",
+    status: "Published",
+    description:
+      "Arabic (RTL) smart sizing and virtual try-on app for fashion shopping. Lets users create a size profile, check size guides from product links, preview outfits virtually with before/after comparison, manage subscriptions, and control photo privacy.",
+    tags: ["Fashion", "Published", "iOS", "Android"],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.meqyas.app",
+      },
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/eg/app/%D9%85%D9%82%D9%8A%D8%A7%D8%B3-meqyas/id6835491976?l=ar",
+      },
+    ],
+  },
+  {
+    name: "Haseen App",
+    date: "Oct 2026",
+    status: "Under progress",
+    description:
+      "Shipments Insurance Platform is a digital product concept for streamlining shipment coverage requests, policy management, and insurance claims tracking.",
+    tags: ["Insurance", "In Progress"],
+    links: [],
+  },
+  {
+    name: "Kam Naqool App",
+    date: "Aug 2026",
+    status: "Published",
+    description:
+      "Saudi marketplace app where users can buy and sell products through live auctions or fixed-price listings.",
+    tags: ["Marketplace", "Published", "Android"],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.Kamnaqool.app",
+      },
+    ],
+  },
+  {
+    name: "Diyar App",
+    date: "Jul 2026",
+    status: "Under progress",
+    description:
+      "Real-estate platform that helps users discover and compare properties, explore investments, and connect with agents to manage inquiries and visits.",
+    tags: ["Real Estate", "In Progress"],
+    links: [],
+  },
+  {
+    name: "Maiyah App",
+    date: "May 2026",
+    status: "Published",
+    description:
+      "A healthcare app that connects users with specialists for scheduled and instant online consultations, with secure in-app payments.",
+    tags: ["Healthcare", "Published", "iOS", "Android"],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.maiyah.app",
+      },
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/eg/app/%D9%85%D8%B9%D9%8A%D8%A9/id6785224352?l=ar",
+      },
+    ],
+  },
+  {
     name: "Wassal App",
     date: "Mar 2026",
-    status: "Under development",
+    status: "Published",
     description:
-      "A bilingual mobile application that connects users with merchants to order construction materials. The application is under development.",
-    tags: ["Construction", "In Progress"],
-    links: [],
+      "A bilingual application that connects users with merchants to order construction materials.",
+    tags: ["Construction", "Published", "Android"],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=org.wassal.app",
+      },
+    ],
   },
   {
     name: "Food Rank App",
@@ -232,7 +342,7 @@ export default function Home() {
 
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">
-                  Mobile Application Developer | Flutter Developer (iOS & Android) | FrontEnd Developer
+                  Mobile Application Developer | Flutter Developer (iOS & Android)
                 </p>
                 <h1 className="mt-4 text-4xl font-semibold text-slate-900 dark:text-white sm:text-5xl font-serif">
                   <span className="inline-flex items-center gap-3">
@@ -255,7 +365,7 @@ export default function Home() {
                   </span>
                 </h1>
                 <p className="mt-3 text-lg font-medium text-[color:var(--accent)]">
-                  Flutter Developer & FrontEnd Developer
+                  Flutter Developer (iOS & Android)
                 </p>
                 <p className="mt-4 text-base text-slate-600 dark:text-slate-300">
                   Building high-quality mobile experiences with scalable architecture,
@@ -419,7 +529,7 @@ export default function Home() {
                 <div className="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between">
                   <span>Title</span>
                   <span className="font-semibold text-slate-900 dark:text-white sm:text-right">
-                    Mobile Application Developer | Flutter Developer (iOS & Android) | FrontEnd Developer
+                    Mobile Application Developer | Flutter Developer (iOS & Android)
                   </span>
                 </div>
                 <div className="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between">
